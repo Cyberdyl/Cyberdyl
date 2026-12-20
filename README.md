@@ -10,7 +10,6 @@ Développeur autodidacte en Belgique. Je construis des outils qui tournent vraim
 |---|---|---|
 | **Jarvis** | Assistant domestique vocal auto-hébergé : téléphone, domotique, caméras, alertes | Python, Home Assistant, Frigate, SIP, Docker |
 | **Bot Discord Vantara** | Bot complet pour un serveur de jeu de rôle FiveM | Node.js, discord.js, TypeScript, SQLite |
-| **Résumé travail** | Résumé quotidien WhatsApp + GitHub envoyé sur Telegram | Python, Docker Compose |
 | **Site d'apprentissage** | 10 parcours et 211 leçons d'informatique | HTML, CSS, JavaScript, Python |
 
 ## Outils
