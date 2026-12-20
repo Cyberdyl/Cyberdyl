@@ -14,4 +14,4 @@ Développeur autodidacte en Belgique. Je construis des outils qui tournent vraim
 
 ## Outils
 
-`Python` `TypeScript` `JavaScript` `Bash` `Next.js` `NestJS` `PostgreSQL` `Docker` `Linux` `Home Assistant`
+`Python` `TypeScript` `JavaScript` `Bash` `React` `Tailwind CSS` `SQLite` `Docker` `Linux` `Home Assistant`
